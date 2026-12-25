@@ -3,7 +3,6 @@ package com.Practice_Day_12;
 import java.util.Scanner;
 
 public class CountPrime {
-
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
